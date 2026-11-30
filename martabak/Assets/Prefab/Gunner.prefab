@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 2790025222620360461}
   - component: {fileID: 4550513370644531508}
   - component: {fileID: 7888142881622018125}
+  - component: {fileID: 4168642135666644626}
   m_Layer: 6
   m_Name: Gunner
   m_TagString: Untagged
@@ -147,7 +148,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.375, y: 0.5}
+    oldSize: {x: 0.75, y: 1}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -186,3 +187,25 @@ MonoBehaviour:
   rangeInCells: 9
   projectilePrefab: {fileID: 2923980619375767032, guid: 12ed64d6fc7b16c4b99574ba6f3a1dda, type: 3}
   firePoint: {fileID: 0}
+--- !u!95 &4168642135666644626
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6976255867343137136}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: a7c9ff9d1610f3049b025a80b0e9a52f, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
