@@ -32,8 +32,8 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -0.0423, y: 0.0239, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.90000004, y: 0.90000004, z: 0.90000004}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -184,7 +184,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TroopController
   fireRate: 1
   damage: 10
-  rangeInCells: 9
+  rangeInCells: 5
   projectilePrefab: {fileID: 2923980619375767032, guid: 12ed64d6fc7b16c4b99574ba6f3a1dda, type: 3}
   firePoint: {fileID: 0}
 --- !u!95 &4168642135666644626

@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2768146b434e2545a83ffc8f780ebce, type: 3}
+  m_Name: Data_Marksman
+  m_EditorClassIdentifier: Assembly-CSharp::PlaceableData
+  displayName: Gunner
+  cost: 25
+  prefab: {fileID: 8619674488868403558, guid: bbc231c1c0c4bc34d9a7a87469e6f0e9, type: 3}
