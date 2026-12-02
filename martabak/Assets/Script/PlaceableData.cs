@@ -9,5 +9,6 @@ public class PlaceableData : ScriptableObject
 {
     public string displayName;
     public int cost = 15;
+    public Sprite icon;          // gambar yang tampil di tombol
     public GameObject prefab;
 }

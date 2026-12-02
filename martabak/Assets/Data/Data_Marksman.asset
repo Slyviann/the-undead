@@ -14,4 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlaceableData
   displayName: Gunner
   cost: 25
+  icon: {fileID: 484291969952883227, guid: 63a201c301a1fcb4ba9135c72cdb91da, type: 3}
   prefab: {fileID: 8619674488868403558, guid: bbc231c1c0c4bc34d9a7a87469e6f0e9, type: 3}
