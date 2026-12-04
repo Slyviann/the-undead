@@ -183,7 +183,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TroopController
   fireRate: 1
-  damage: 10
+  damage: 15
   rangeInCells: 5
   projectilePrefab: {fileID: 2923980619375767032, guid: 12ed64d6fc7b16c4b99574ba6f3a1dda, type: 3}
   firePoint: {fileID: 0}
