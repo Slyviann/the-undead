@@ -54,7 +54,7 @@ AudioMixerController:
   - guid: 355d53197e6a15d46b2502d8b54dc585
     name: MusicVol
   - guid: c89e234b5052c6948879dbb7be513b76
-    name: MyExposedParam 2
+    name: SFXVol
   m_AudioMixerGroupViews:
   - guids:
     - 7926762d76dd34d4f87cba2956c22816

@@ -143,17 +143,11 @@ public class GameUI : MonoBehaviour
     /// Sementara: keluar dari game (di editor: stop Play).
     /// Nanti diganti jadi kembali ke scene Main Menu.
     /// </summary>
-    public void Quit()
+    public void QuitToMenu()
     {
-        Time.timeScale = 1f;
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false;
-#else
-        Application.Quit();
-#endif
-        // Nanti: SceneManager.LoadScene("MainMenu");
+        Time.timeScale = 1f;   // wajib, karena saat pause timeScale = 0
+        SceneManager.LoadScene("MainMenu");
     }
-
     static bool PausePressed()
     {
 #if ENABLE_INPUT_SYSTEM
