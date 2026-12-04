@@ -23,6 +23,7 @@ public class Wave
 /// <summary>
 /// Menjalankan wave satu per satu. Wave selesai kalau semua zombie wave itu mati.
 /// Menang kalau semua wave selesai; kalah dipanggil lewat GameOver().
+/// Memberi tahu GameUI lewat event (wave mulai, wave selesai, menang, kalah).
 /// </summary>
 public class WaveManager : MonoBehaviour
 {
@@ -37,8 +38,12 @@ public class WaveManager : MonoBehaviour
 
     [Header("UI (opsional)")]
     public TMP_Text waveText;
-    public GameObject winPanel;
-    public GameObject losePanel;
+
+    // (nomor wave, total wave)
+    public event Action<int, int> OnWaveStarted;
+    public event Action<int, int> OnWaveCleared;
+    public event Action OnWon;
+    public event Action OnLost;
 
     public int CurrentWave { get; private set; }
 
@@ -65,6 +70,7 @@ public class WaveManager : MonoBehaviour
         {
             CurrentWave = i + 1;
             UpdateUI();
+            OnWaveStarted?.Invoke(CurrentWave, waves.Count);
 
             yield return StartCoroutine(SpawnWave(waves[i]));
 
@@ -72,6 +78,7 @@ public class WaveManager : MonoBehaviour
             if (gameEnded) yield break;
 
             NotifyWaveFinished();
+            OnWaveCleared?.Invoke(CurrentWave, waves.Count);
 
             if (i < waves.Count - 1)
                 yield return new WaitForSeconds(timeBetweenWaves);
@@ -132,20 +139,21 @@ public class WaveManager : MonoBehaviour
     {
         if (gameEnded) return;
         gameEnded = true;
-        if (winPanel != null) winPanel.SetActive(true);
+        Time.timeScale = 0f;
         Debug.Log("MENANG!");
+        OnWon?.Invoke();
     }
 
     public void GameOver()
     {
         if (gameEnded) return;
         gameEnded = true;
-        if (losePanel != null) losePanel.SetActive(true);
-        Debug.Log("KALAH!");
         Time.timeScale = 0f;
+        Debug.Log("KALAH!");
+        OnLost?.Invoke();
     }
 
-    /// <summary>Hubungkan ke tombol Restart.</summary>
+    /// <summary>Tetap disediakan; GameUI.Restart() melakukan hal yang sama.</summary>
     public void Restart()
     {
         Time.timeScale = 1f;

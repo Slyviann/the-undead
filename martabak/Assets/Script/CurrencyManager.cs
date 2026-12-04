@@ -45,7 +45,7 @@ public class CurrencyManager : MonoBehaviour
 
     void Refresh()
     {
-        if (meatText != null) meatText.text = "Meat: " + Meat;
+        if (meatText != null) meatText.text = Meat.ToString();
         OnMeatChanged?.Invoke(Meat);
     }
 }

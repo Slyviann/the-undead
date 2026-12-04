@@ -32,6 +32,7 @@ public class PlacementManager : MonoBehaviour
 
     void Update()
     {
+        if (Time.timeScale == 0f) return;
         if (selected == null) return;
 
         if (RightClicked())
