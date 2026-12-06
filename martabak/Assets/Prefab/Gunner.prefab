@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 4550513370644531508}
   - component: {fileID: 7888142881622018125}
   - component: {fileID: 4168642135666644626}
+  - component: {fileID: 8685780510784256618}
   m_Layer: 6
   m_Name: Gunner
   m_TagString: Untagged
@@ -187,6 +188,7 @@ MonoBehaviour:
   rangeInCells: 5
   projectilePrefab: {fileID: 2923980619375767032, guid: 12ed64d6fc7b16c4b99574ba6f3a1dda, type: 3}
   firePoint: {fileID: 0}
+  shootClip: {fileID: 8300000, guid: 90f3b8956a80a7b4099635c0ac15b992, type: 3}
 --- !u!95 &4168642135666644626
 Animator:
   serializedVersion: 7
@@ -209,3 +211,20 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &8685780510784256618
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6976255867343137136}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2174f3ccc4f857c4796825b57d58fdd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HealthSFX
+  hitClip: {fileID: 8300000, guid: a0b3dcd34477ced4f92a349df7b3831c, type: 3}
+  destroyClip: {fileID: 8300000, guid: 9f199f58f02d9e0458fb2c0c2370af36, type: 3}
+  hitVolume: 0.5
+  destroyVolume: 0.8
+  hitCooldown: 0.15

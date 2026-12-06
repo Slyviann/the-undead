@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 8443439324058533083}
   - component: {fileID: 5037232507231474428}
   - component: {fileID: 8745821723150510353}
+  - component: {fileID: 5387363556630165373}
   m_Layer: 6
   m_Name: barrier
   m_TagString: Untagged
@@ -85,7 +86,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 8790154677910664958, guid: 932f2d25d01d3c447aa8bcbf6af59634, type: 3}
+  m_Sprite: {fileID: 732617011232677726, guid: 178f488d934de054dba1b78e93e66369, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -133,7 +134,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.9375, y: 0.96875}
+    oldSize: {x: 0.75, y: 1}
     newSize: {x: 0.9375, y: 0.96875}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -183,3 +184,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HealthTint
   target: {fileID: 0}
   damagedColor: {r: 0.55, g: 0.3, b: 0.3, a: 1}
+--- !u!114 &5387363556630165373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 436195967289805772}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2174f3ccc4f857c4796825b57d58fdd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HealthSFX
+  hitClip: {fileID: 8300000, guid: 9ff0bf5c5b342264caea5a298b891950, type: 3}
+  destroyClip: {fileID: 8300000, guid: 6ab7ad24c91183e4ab37027f69a16b0d, type: 3}
+  hitVolume: 0.5
+  destroyVolume: 0.8
+  hitCooldown: 0.15

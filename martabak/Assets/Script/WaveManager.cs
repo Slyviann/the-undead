@@ -135,12 +135,15 @@ public class WaveManager : MonoBehaviour
     }
 
     // ---------- Menang / Kalah ----------
+[SerializeField] private AudioClip winClip;
+[SerializeField] private AudioClip loseClip;
     void Win()
     {
         if (gameEnded) return;
         gameEnded = true;
         LevelSelector.UnlockNextLevel(GameSession.SelectedLevel);
         Time.timeScale = 0f;
+        SFXPlayer.Play(winClip);    
         Debug.Log("MENANG!");
         OnWon?.Invoke();
     }
@@ -150,6 +153,7 @@ public class WaveManager : MonoBehaviour
         if (gameEnded) return;
         gameEnded = true;
         Time.timeScale = 0f;
+        SFXPlayer.Play(loseClip);
         Debug.Log("KALAH!");
         OnLost?.Invoke();
     }

@@ -11,7 +11,7 @@ public class Health : MonoBehaviour
     public bool IsDead { get; private set; }
 
     public event Action<Health> OnDied;
-
+    public event Action<Health> OnDamaged;
     void Awake()
     {
         CurrentHP = maxHP;
@@ -30,4 +30,5 @@ public class Health : MonoBehaviour
             if (destroyOnDeath) Destroy(gameObject);
         }
     }
+
 }
