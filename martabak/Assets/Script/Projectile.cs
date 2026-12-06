@@ -20,12 +20,14 @@ public class Projectile : MonoBehaviour
         transform.position += Vector3.right * speed * Time.deltaTime;
     }
 
+    [SerializeField] private AudioClip hitClip;
     void OnTriggerEnter2D(Collider2D other)
     {
         ZombieController zombie = other.GetComponentInParent<ZombieController>();
         if (zombie == null || zombie.IsDead) return;
 
         zombie.TakeDamage(damage);
+        SFXPlayer.Play(hitClip, 0.5f);
         Destroy(gameObject);
     }
 }

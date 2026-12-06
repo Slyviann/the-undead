@@ -38,7 +38,7 @@ public class ZombieController : MonoBehaviour
         health.OnDied += HandleDied;
     }
 
-    void OnEnable()  { Alive.Add(this); }
+    void OnEnable() { Alive.Add(this); }
     void OnDisable() { Alive.Remove(this); }
 
     public void TakeDamage(int amount)
@@ -46,6 +46,7 @@ public class ZombieController : MonoBehaviour
         health.TakeDamage(amount);
     }
 
+    [SerializeField] private AudioClip deathClip;
     void Update()
     {
         if (health.IsDead) return;
@@ -59,7 +60,10 @@ public class ZombieController : MonoBehaviour
             {
                 attackTimer = attackInterval;
                 Health target = hit.collider.GetComponentInParent<Health>();
-                if (target != null) target.TakeDamage(damage);
+                if (target != null)
+                {
+                    target.TakeDamage(damage);
+                }
             }
         }
         else
@@ -74,6 +78,7 @@ public class ZombieController : MonoBehaviour
 
     void HandleDied(Health h)
     {
+        SFXPlayer.Play(deathClip, 0.7f);
         CurrencyManager.Instance.Add(meatDrop); // langsung masuk saldo (versi sederhana GDD)
         OnDied?.Invoke(this);
     }

@@ -30,6 +30,7 @@ public class PlacementManager : MonoBehaviour
         selected = null;
     }
 
+[SerializeField] private AudioClip placeClip;
     void Update()
     {
         if (Time.timeScale == 0f) return;
@@ -57,7 +58,8 @@ public class PlacementManager : MonoBehaviour
         }
 
         GameObject go = Instantiate(selected.prefab, grid.CellToWorld(row, col), Quaternion.identity);
-
+        SFXPlayer.Play(placeClip); 
+        
         GridUnit unit = go.GetComponent<GridUnit>();
         if (unit == null) unit = go.AddComponent<GridUnit>();
         unit.Init(row, col);

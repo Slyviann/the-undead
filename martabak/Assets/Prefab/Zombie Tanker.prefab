@@ -131,6 +131,8 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 64
   row: 0
+  attackClip: {fileID: 8300000, guid: a0b3dcd34477ced4f92a349df7b3831c, type: 3}
+  deathClip: {fileID: 8300000, guid: 46a40d1095d64204aa09c37bc7fe1002, type: 3}
 --- !u!61 &3943965073872982224
 BoxCollider2D:
   m_ObjectHideFlags: 0

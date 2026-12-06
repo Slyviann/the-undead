@@ -49,10 +49,13 @@ public class TroopController : MonoBehaviour
         return false;
     }
 
+    [SerializeField] private AudioClip shootClip;
+
     void Shoot()
     {
         Vector3 pos = firePoint != null ? firePoint.position : transform.position;
         Projectile p = Instantiate(projectilePrefab, pos, Quaternion.identity);
         p.damage = damage;
+        SFXPlayer.Play(shootClip, 0.7f);
     }
 }
