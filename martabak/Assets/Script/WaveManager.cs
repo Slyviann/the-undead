@@ -139,6 +139,7 @@ public class WaveManager : MonoBehaviour
     {
         if (gameEnded) return;
         gameEnded = true;
+        LevelSelector.UnlockNextLevel(GameSession.SelectedLevel);
         Time.timeScale = 0f;
         Debug.Log("MENANG!");
         OnWon?.Invoke();
